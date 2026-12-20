@@ -32,8 +32,6 @@ the five website files above to `main`, then select **Deploy from a branch**,
 Progress lasts for the current game session; there are no accounts, cloud saves,
 or online leaderboards.
 
-## Play and develop locally
-
 For a local server, run `node serve.cjs` and open http://localhost:4173.
 
 - Move: arrow keys or A / D
