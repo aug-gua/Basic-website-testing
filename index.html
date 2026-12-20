@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="description" content="A tiny mountain. A big adventure. Summit is a pixel-art platformer with dashes, wall jumps, and a little persistence.">
+  <title>SUMMIT — A little higher.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-frame" id="game-frame">
+          <canvas id="game" width="640" height="360" tabindex="0" aria-label="Pixel mountain platformer. Arrow keys to move, Space to jump, X or Shift to dash. Jump while touching a wall to wall jump."></canvas>
+          <div class="game-hud" id="hud"><div class="hud-left"><span class="live-dot"></span><span id="area">BASE CAMP</span></div><div class="hud-right"><span title="Moonberries collected"><span class="berry-icon">✦</span> <b id="berries">0</b><span class="muted"> / 5</span></span><span class="hud-separator"></span><span class="timer" id="timer">00:00.0</span><button class="icon-button" id="pause-button" title="Pause (Esc)" aria-label="Pause game">Ⅱ</button></div></div>
+          <div class="start-overlay" id="start-overlay"><div class="start-content" id="title-content"><h1>SUMMIT</h1><div class="choice"><span id="level-number">01 / 07</span><select id="level-select" aria-label="Choose level"><option value="0">The Mossy Pass</option><option value="1">Frostline</option><option value="2">Ember Ridge</option><option value="3">Midnight Spires</option><option value="4">The Impossible Summit</option><option value="5">Switchback Glacier</option><option value="6">Skyhook Pass</option></select><span id="difficulty-label">HARD</span></div><button class="primary-button" id="start-button">START CLIMB ↗</button><div class="toolbar-actions"><button id="sound-button" aria-label="Enable sound" title="Toggle sound"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8h4l4-4v12l-4-4H3zM14 7l4 6m0-6-4 6"/></svg><span id="sound-label">SOUND OFF</span></button><span class="divider">/</span><button id="fullscreen-button" aria-label="Toggle fullscreen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg><span>FULLSCREEN</span></button></div></div></div>
+          <div class="dialog-layer hidden" id="pause-overlay"><div class="game-dialog"><p class="eyebrow">A MOMENT TO BREATHE</p><h2>Mountains can wait.</h2><p>Your climb is right where you left it.</p><button class="primary-button" id="resume-button">KEEP CLIMBING <span>↗</span></button><button class="quiet-button" id="restart-button">Restart level</button><button class="quiet-button" id="menu">Title screen</button><div id="pause-tools"></div></div></div>
+          <div class="dialog-layer hidden" id="win-overlay"><div class="game-dialog"><p class="eyebrow">EVERY LITTLE LEAP GOT YOU HERE</p><div class="win-star">✦</div><h2 id="win-heading">A little higher.</h2><p id="win-copy">You made it to the summit. Take in the view.</p><div class="win-stats"><div><b id="finish-time">00:00</b><span>CLIMB TIME</span></div><div><b id="finish-deaths">0</b><span>FRESH STARTS</span></div><div><b id="finish-berries">0 / 5</b><span>MOONBERRIES</span></div></div><button class="primary-button" id="next-button">NEXT LEVEL <span>↗</span></button><button class="quiet-button" id="again-button">Replay this level</button><button class="quiet-button" id="win-menu">Title screen</button></div></div>
+          <div class="game-toast" id="toast" aria-live="polite"></div>
+          <div class="bottom-hud"><span><i class="dash-light" id="dash-light"></i><span id="dash-status">DASH READY</span></span><button id="preview" class="hidden">B · Preview</button><span id="checkpoint-label">01 / 04 CHECKPOINTS</span></div>
+          <div class="touch-controls" id="touch-controls"><div><button data-key="ArrowLeft" aria-label="Move left">←</button><button data-key="ArrowRight" aria-label="Move right">→</button><button data-key="ArrowUp" aria-label="Aim upward">↑</button><button data-key="ArrowDown" aria-label="Aim downward">↓</button></div><div><button data-key="KeyX" aria-label="Dash">X</button><button data-key="Space" aria-label="Jump">↥</button></div></div>
+        </div>
+        <script src="skyhook-replay.js"></script><script src="game.js"></script></body></html>
