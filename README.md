@@ -20,17 +20,62 @@ API keys, package installation, or paid hosting is needed.
    For a repository named `summit`, the usual address is
    `https://YOUR-USERNAME.github.io/summit/`.
 
-The deployment publishes only `index.html`, `style.css`, `game.js`,
-`skyhook-replay.js`, and `.nojekyll`. The local server and tests are development
+The deployment publishes `index.html`, `privacy.html`, `terms.html`, `style.css`,
+`game.js`, `skyhook-replay.js`, and `.nojekyll`. The local server and tests are development
 tools; GitHub Pages runs the game directly in each visitor's browser. Relative
 asset links support both a repository address such as `/summit/` and a custom domain.
 
 If you prefer uploading files through GitHub's website, you can instead upload
-the five website files above to `main`, then select **Deploy from a branch**,
+the seven website files above to `main`, then select **Deploy from a branch**,
 **main**, and **/(root)** in Pages settings. This option does not need the workflow.
 
 Progress lasts for the current game session; there are no accounts, cloud saves,
 or online leaderboards.
+
+## Play and develop locally
+
+The website includes one labeled ad placeholder below the game, separated from
+the game frame by 160 CSS pixels. It reserves 250 pixels of height on desktop
+and 100 pixels on narrow screens. The page scrolls to reach it; fullscreen
+continues to show only the game. No ad requests or advertising cookies are
+introduced by the placeholder.
+
+To enable ads after approval, replace the `.ad-placeholder` span in `index.html`
+with your responsive ad-unit markup inside `#ad-slot` and publish your supplied `ads.txt` entry at
+the website root. Configure privacy disclosures and consent before enabling
+ad requests. If using the included GitHub Pages workflow, also add `ads.txt`
+to its website copy step. The privacy and terms pages are already included. Cloudflare Pages
+publishes from the configured output directory independently of that workflow.
+Recheck ad spacing and size on desktop and touch devices with the real unit.
+
+## Privacy policy and terms
+
+The footer links to `privacy.html` and `terms.html`. Both contain no embedded scripts
+and work at a repository subpath or on Cloudflare Pages. Cloudflare may inject
+its Web Analytics beacon when serving the deployed pages. The terms preserve
+the MIT permissions described by the project owner; this local folder does
+not yet contain the repository's LICENSE file. Keep that existing file and
+its copyright notices when publishing changes.
+
+The notices identify aug gua (United States) as the operator and
+acarthatsmiles@gmail.com as the public contact, as supplied by the project owner.
+Before publication, confirm the hosting configuration, logging/retention, audience,
+and any analytics or advertising installed outside these local files, and adapt
+the disclosures as appropriate. The supplied repository is
+https://github.com/aug-gua/Basic-website-testing.
+
+The privacy policy discloses Cloudflare Web Analytics, enabled by the owner in
+Cloudflare. Do not add a duplicate manual beacon when automatic injection is enabled.
+The game page includes the AdSense loader for publisher ca-pub-1942477723147943.
+Do not add a second copy. The policies disclose this loader, but no manual
+display ad unit has been added. Auto ads are controlled separately in AdSense.
+Before deploying the loader, configure Google's certified consent message and
+applicable regional choices in Privacy & messaging, using the published privacy
+policy URL. Review Auto ads settings if the intent is verification only.
+The local files cannot confirm site approval or account-level consent settings.
+Update disclosures for the actual advertising providers and configuration.
+A privacy-page link is not a
+consent tool. Keep the privacy page free of advertising and consent-message scripts.
 
 For a local server, run `node serve.cjs` and open http://localhost:4173.
 

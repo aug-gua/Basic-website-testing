@@ -26,3 +26,14 @@ select{background:#234757;color:white;border:1px solid #89afab;padding:8px;font:
 body:not(.playing) :is(.game-hud,.bottom-hud){display:none}
 
 #preview{pointer-events:auto;background:#153541eb;color:#c4f0d5;font: bold 13px monospace;border:1px solid #a7e1ca;border-radius:4px;padding:5px 10px}
+.site-footer{padding:24px 16px 32px;text-align:center;color:#a6b8bd;font-size:13px}
+.site-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.site-footer a,.legal-content a{color:#c4f0d5;text-underline-offset:4px}
+.site-footer a:hover,.legal-content a:hover{color:#f5cda3}
+.legal-page{color:#dce6e6;line-height:1.75}
+.legal-content{max-width:780px;margin:auto;padding:40px 24px}
+.legal-content h1{margin:24px 0 8px;font:700 clamp(30px,6vw,44px)/1.2 Arial,sans-serif;letter-spacing:-1px;text-shadow:none;color:#fff5d6;overflow-wrap:anywhere}
+.legal-content h2{margin:32px 0 10px;font-size:21px;line-height:1.35;color:#fff5d6}
+.legal-content p{margin:0 0 16px}
+.legal-updated{color:#a6b8bd;font-size:13px}
+.back-link{font-size:14px}
