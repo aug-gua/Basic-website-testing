@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<main class="site-content">
 <div class="game-frame" id="game-frame">
           <canvas id="game" width="640" height="360" tabindex="0" aria-label="Pixel mountain platformer. Arrow keys to move, Space to jump, X or Shift to dash. Jump while touching a wall to wall jump."></canvas>
           <div class="game-hud" id="hud"><div class="hud-left"><span class="live-dot"></span><span id="area">BASE CAMP</span></div><div class="hud-right"><span title="Moonberries collected"><span class="berry-icon">✦</span> <b id="berries">0</b><span class="muted"> / 5</span></span><span class="hud-separator"></span><span class="timer" id="timer">00:00.0</span><button class="icon-button" id="pause-button" title="Pause (Esc)" aria-label="Pause game">Ⅱ</button></div></div>
@@ -21,4 +22,12 @@
           <div class="bottom-hud"><span><i class="dash-light" id="dash-light"></i><span id="dash-status">DASH READY</span></span><button id="preview" class="hidden">B · Preview</button><span id="checkpoint-label">01 / 04 CHECKPOINTS</span></div>
           <div class="touch-controls" id="touch-controls"><div><button data-key="ArrowLeft" aria-label="Move left">←</button><button data-key="ArrowRight" aria-label="Move right">→</button><button data-key="ArrowUp" aria-label="Aim upward">↑</button><button data-key="ArrowDown" aria-label="Aim downward">↓</button></div><div><button data-key="KeyX" aria-label="Dash">X</button><button data-key="Space" aria-label="Jump">↥</button></div></div>
         </div>
+        <aside class="ad-section" aria-label="Advertisement">
+          <p class="ad-label">ADVERTISEMENT</p>
+          <div class="ad-slot" id="ad-slot">
+            <!-- Replace this placeholder with your approved responsive AdSense ad unit. -->
+            <span class="ad-placeholder">Ad space</span>
+          </div>
+        </aside>
+</main>
         <script src="skyhook-replay.js"></script><script src="game.js"></script></body></html>
